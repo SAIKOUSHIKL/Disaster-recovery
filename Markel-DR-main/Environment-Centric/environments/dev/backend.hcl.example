@@ -1,0 +1,6 @@
+resource_group_name  = "<terraform-state-resource-group>"
+storage_account_name = "<terraform-state-storage-account>"
+container_name       = "tfstate"
+key                  = "drp/dev/resource-group.tfstate"
+
+
